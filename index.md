@@ -8,13 +8,15 @@ title: Cadenze
 
 # About me
 
-Hi, I'm Boris, a PhD candidate in Pure Mathematics at the University of Waterloo.
+Hi, I'm Boris, a PhD candidate in Pure Mathematics at the University of Waterloo,
+and currently affiliated with the Perimeter Institute of Theoretical Physics,
+where I hold a resident PhD position.
 I am studying algebra and algebraic geometry
 under Drs. Jason Bell and Ben Webster.
 I am currently working on a problem in non-commutative algebra,
 which aims to help us better understand filtered deformations over domains.
 
-Previously, I obtained my MMath in the same department;
+Previously, I obtained my MMath also at the same department in Waterloo;
 and before that, I studied physics and mathematics
 during my BSc at the University of British Columbia in Vancouver.
 My [curriculum vitae](files/cv.pdf) is linked here.
